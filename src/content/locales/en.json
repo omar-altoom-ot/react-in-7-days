@@ -1,0 +1,2359 @@
+{
+  "brand": "React in 7 Days",
+  "home": "Home",
+  "roadmap": "Roadmap",
+  "cheat": "Cheat Sheet",
+  "capstone": "Capstone",
+  "search": "Search",
+  "searchPlaceholder": "Search concepts, modules, and topics…",
+  "searchEmpty": "No matching concepts or modules.",
+  "searchPrompt": "Try “JSX”, “props”, or “Vite”.",
+  "language": "Language",
+  "light": "Switch to light theme",
+  "dark": "Switch to dark theme",
+  "menu": "Open navigation",
+  "close": "Close",
+  "skip": "Skip to content",
+  "course": "Course modules",
+  "heroEyebrow": "THE INTERACTIVE REACT COURSE",
+  "heroTitle": "React in",
+  "heroAccent": "7 Days.",
+  "heroText": "Build real projects, experiment with live code, and learn React one day at a time.",
+  "start": "Start Learning",
+  "resume": "Continue Learning",
+  "viewRoadmap": "View Roadmap",
+  "heroDays": "7-day plan",
+  "heroModules": "10 modules",
+  "heroLabs": "Live playgrounds",
+  "progressTitle": "Your Learning Progress",
+  "progressCount": "{{count}} of {{total}} modules completed",
+  "capstoneCount": "{{count}} of {{total}} requirements complete",
+  "continue": "Continue where you left off",
+  "roadmapTitle": "The 7-Day Roadmap",
+  "roadmapText": "A day-by-day path from your first component to a complete React app.",
+  "dayLabel": "DAY {{day}}",
+  "moduleLabel": "Module {{module}}",
+  "available": "Start day",
+  "reviewDay": "Review day",
+  "continueDay": "Continue day",
+  "planned": "Coming soon",
+  "finished": "Completed",
+  "dayModules": "{{count}} modules",
+  "dayModule": "1 module",
+  "dayProject": "1 project",
+  "explore": "Explore capstone",
+  "footer": "Learn by reading, building, and trying again.",
+  "concepts": "Concepts",
+  "explain": "Explanation",
+  "code": "Code Example",
+  "diagram": "Flow Diagram",
+  "playground": "Try It Yourself",
+  "demo": "Live Demo",
+  "quiz": "Quick Quiz",
+  "task": "Module Task",
+  "summary": "Summary",
+  "comments": "Show line-by-line comments",
+  "copy": "Copy code",
+  "copied": "Copied",
+  "copyError": "Could not copy. Select the code to copy it manually.",
+  "step": "Step {{current}} of {{total}}",
+  "nextStep": "Next step",
+  "restartFlow": "Restart flow",
+  "previousStep": "Previous step",
+  "showSolution": "Show solution",
+  "hideSolution": "Hide solution",
+  "runPlayground": "Open playground",
+  "editorHint": "Edit the starter code and watch your changes in the preview.",
+  "loadingEditor": "Loading the editor…",
+  "editorError": "The editor couldn’t load. You can still copy and run the example locally.",
+  "challenge": "Challenge",
+  "correct": "Correct",
+  "incorrect": "Try again",
+  "score": "Score {{count}} / {{total}}",
+  "resetQuiz": "Reset quiz",
+  "mark": "Mark concept complete",
+  "marked": "Concept completed",
+  "nextConcept": "Next concept",
+  "nextModule": "Go to next module",
+  "backRoadmap": "Back to roadmap",
+  "upNext": "Up next",
+  "pendingTitle": "This module is planned",
+  "pendingText": "This lesson will be available when its content is ready.",
+  "cheatDescription": "A compact reference for React hooks and Redux data flow.",
+  "hooksTitle": "React Hooks",
+  "reduxTitle": "Redux Data Flow",
+  "capstoneDescription": "Build a small app that brings together routing, API calls, hooks, and Redux Toolkit.",
+  "requirements": "Project requirements",
+  "revision": "Revise weak topics",
+  "revisionEmpty": "Finished quizzes with incorrect answers will appear here.",
+  "missing": "We couldn’t find that page.",
+  "days": {
+    "1": {
+      "title": "React Foundations",
+      "description": "Get familiar with React and learn how JSX turns ideas into interfaces."
+    },
+    "2": {
+      "title": "Components & State",
+      "description": "Make reusable components and give your app a memory."
+    },
+    "3": {
+      "title": "All About Hooks",
+      "description": "Spend a full day on hooks, from effects and refs to your first custom hook."
+    },
+    "4": {
+      "title": "Forms & Routing",
+      "description": "Handle user input and give your app multiple pages."
+    },
+    "5": {
+      "title": "Working with APIs",
+      "description": "Bring in real data and make loading and errors clear."
+    },
+    "6": {
+      "title": "Redux & Global State",
+      "description": "Learn Redux data flow, then add Redux Toolkit to a React project."
+    },
+    "7": {
+      "title": "Build Your Capstone",
+      "description": "Build a complete app and revisit the quiz topics you found tricky."
+    }
+  },
+  "modules": {
+    "1": {
+      "title": "Introduction to React",
+      "description": "Understand single-page apps, build with components, and start your first React project with Vite.",
+      "task": {
+        "title": "Build a two-view welcome app",
+        "items": [
+          "Create a React starter with Vite and open the dev server.",
+          "Write a Welcome component and mount the app using createRoot.",
+          "Add two view buttons that change the content without a document reload."
+        ]
+      },
+      "summary": "React builds a UI from components. In an SPA those components can switch views inside the existing document. Vite runs the project and createRoot attaches it to the page."
+    },
+    "2": {
+      "title": "JSX & Virtual DOM",
+      "description": "Write JSX, render lists with stable keys, and see how React updates the browser.",
+      "task": {
+        "title": "Build a reading list",
+        "items": [
+          "Show a title and the book count using JSX expressions.",
+          "Render at least three books with map and stable keys.",
+          "Add a button that reverses the order and verify that the title stays the same."
+        ]
+      },
+      "summary": "JSX mixes markup with values from JavaScript. Stable keys help React match items when their order changes. React renders a description of the interface and commits the changes needed in the DOM."
+    },
+    "3": {
+      "title": "Components & Props",
+      "description": "Build reusable function components, recognize class components, and pass data through props.",
+      "task": {
+        "title": "Build a small profile directory",
+        "items": [
+          "Write a function component for a profile card.",
+          "Pass different names and levels to at least two cards.",
+          "Use children to place the cards inside a reusable Panel.",
+          "Find the render method in the class example and rewrite that example as a function."
+        ]
+      },
+      "summary": "Function components return JSX and class components return JSX from render. Props carry values from parent to child. Use children to reuse a layout with different content."
+    },
+    "4": {
+      "title": "State Management",
+      "description": "Compare props and state. Update state with useState and class setState.",
+      "task": {
+        "title": "Build a scorekeeper",
+        "items": [
+          "Keep score as state and pass in a player name as a prop.",
+          "Add increase and decrease buttons that use previous-state updaters.",
+          "Build a class version that uses this.setState and compare the behavior."
+        ]
+      },
+      "summary": "Parents pass props. Components use state for values they need React to remember. When a new value depends on the previous one, use a functional updater with either useState or class setState."
+    },
+    "5": {
+      "title": "React Hooks",
+      "description": "Explore hooks, Axios, rest and spread, and Tailwind.",
+      "task": {
+        "title": "Build a focus timer and task picker",
+        "items": [
+          "Build and clean up a running timer with useState and useEffect.",
+          "Focus a task input with useRef, then share the theme with useContext.",
+          "Make a custom hook that requests task data with Axios and cancels obsolete requests.",
+          "Try useMemo and useCallback on a searchable list and explain each dependency.",
+          "Use rest to forward button props, spread to copy state, and Tailwind to style both themes."
+        ]
+      },
+      "summary": "State remembers values, effects synchronize external work, and refs hold values or DOM nodes without requesting a render. Context shares values with descendants. Custom hooks share logic, and memoization can cache work and references when dependencies stay the same. Use rest and spread to gather and copy values, and Tailwind for styles."
+    },
+    "6": {
+      "title": "Event Handling & Forms",
+      "description": "Handle events, build forms, and validate inputs.",
+      "task": {
+        "title": "Build a signup form",
+        "items": [
+          "Control the display name with state and update it from onChange.",
+          "Read an uncontrolled field with FormData and add a native required rule.",
+          "Handle submit, validate the trimmed name, and show a readable error or success message."
+        ]
+      },
+      "summary": "Event handlers respond to user actions. A controlled field reads from React state, while an uncontrolled field lets the browser manage its value. Validate inputs when submitting and explain failures in text."
+    },
+    "7": {
+      "title": "Routing with React Router",
+      "description": "Use routes, links, parameters, nested routes, and Outlet.",
+      "task": {
+        "title": "Build a small library router",
+        "items": [
+          "Create a catalog route and link to two books.",
+          "Read each book ID in a shared Details component with useParams.",
+          "Add a dashboard layout with an index and a settings route rendered through Outlet."
+        ]
+      },
+      "summary": "Routes maps a location to elements, Link navigates within the app, and useParams reads variable segments. Nested routes can share a layout that renders their content through Outlet."
+    },
+    "8": {
+      "title": "Consuming APIs",
+      "description": "Fetch data, handle loading and errors, and clean up requests.",
+      "task": {
+        "title": "Build a user directory",
+        "items": [
+          "Fetch users inside a useEffect and key each row by ID.",
+          "Show distinct loading, empty, and error states and provide a retry control.",
+          "Add a user details request with an Axios client.",
+          "Abort a request when the selected user changes or the component unmounts."
+        ]
+      },
+      "summary": "Fetch gives you a response object whose status you check before reading JSON. Axios provides the parsed body and rejects HTTP failures by default. With either client, use an inner async function and return cleanup from the effect."
+    },
+    "9": {
+      "title": "Introduction to Redux",
+      "description": "Follow actions from the UI through reducers and back to the UI.",
+      "task": {
+        "title": "Trace a notification through Redux",
+        "items": [
+          "Define receive and clear actions with meaningful types.",
+          "Write a plain reducer that returns a new state and keeps unknown actions unchanged.",
+          "Configure the store, dispatch both actions, and explain how the new count reaches the UI."
+        ]
+      },
+      "summary": "The UI dispatches an action to a Redux store. The reducer calculates the next state, and the store makes it available to subscribed readers. Write actions that describe events and reducers that compute predictable updates."
+    },
+    "10": {
+      "title": "Using Redux in React Projects",
+      "description": "Create slices and connect React to the store with React Redux hooks.",
+      "task": {
+        "title": "Build a React notification center",
+        "items": [
+          "Define an inbox slice and register it with configureStore.",
+          "Wrap the notification panel in Provider and display its items with useSelector.",
+          "Use useDispatch to add and clear notifications, using a stable key for each item.",
+          "In Redux DevTools, identify the received action, its payload, and what changed in state."
+        ]
+      },
+      "summary": "Redux Toolkit groups a feature’s reducer and actions into a slice. Provider makes the store available, useSelector subscribes to selected state, and useDispatch sends actions. Redux DevTools lets you inspect those actions and the resulting state."
+    }
+  },
+  "lessons": {
+    "spa": {
+      "title": "React and single-page apps",
+      "explanation": "React is a library for building user interfaces from pieces that can update independently. A single-page app (SPA) loads one HTML document and changes the view as you move around. Think of it as a theater changing sets on the same stage. The browser may still fetch data in the background, and a router can keep the URL in sync with the view.",
+      "diagramSteps": [
+        {
+          "label": "Load the shell",
+          "description": "The browser loads the document and React code."
+        },
+        {
+          "label": "Choose a view",
+          "description": "The user clicks a button or link."
+        },
+        {
+          "label": "Update the screen",
+          "description": "React shows the chosen content inside the same document."
+        }
+      ],
+      "challenge": "Add a “Contact” view and a button that opens it.",
+      "comments": [
+        "Import the hook that remembers the active view.",
+        "Define the app component.",
+        "Start with the home view selected.",
+        "Return the screen as JSX.",
+        "Group the screen in one element.",
+        "Switch to the Home view on this click.",
+        "Switch to the About view on this click.",
+        "Render the label for the selected view.",
+        "Close the main region.",
+        "Finish the JSX return.",
+        "Close the component."
+      ],
+      "demo": [
+        "Home",
+        "About",
+        "Welcome to the same page.",
+        "This view changed without a document reload."
+      ],
+      "quiz": [
+        {
+          "question": "What stays loaded as you navigate within an SPA?",
+          "options": [
+            "The same HTML document",
+            "Every possible screen",
+            "Only the latest API response"
+          ],
+          "answer": 0,
+          "feedback": "Client-side navigation keeps the document and changes the content inside it."
+        },
+        {
+          "question": "Can an SPA request data after the first load?",
+          "options": [
+            "Only after a refresh",
+            "Yes, it can fetch in the background",
+            "Only when the tab closes"
+          ],
+          "answer": 1,
+          "feedback": "The app can request data whenever it needs it."
+        },
+        {
+          "question": "What can keep a view and its URL in sync?",
+          "options": [
+            "A CSS rule",
+            "An image tag",
+            "A client-side router"
+          ],
+          "answer": 2,
+          "feedback": "A router connects URL changes to the view the app shows."
+        }
+      ]
+    },
+    "building-blocks": {
+      "title": "Build with components",
+      "explanation": "A component is a piece of the interface with its own job, like a profile card or a navigation bar. Think of components as LEGO bricks that snap together to make something bigger. Give a component a name that starts with a capital letter and use it like a tag. You can place the same component in several parts of a screen.",
+      "diagramSteps": [
+        {
+          "label": "Define a piece",
+          "description": "Write a function that returns the interface for one piece."
+        },
+        {
+          "label": "Place it in the app",
+          "description": "Use the component name as a JSX tag."
+        },
+        {
+          "label": "Reuse it",
+          "description": "Place the tag again wherever that piece belongs."
+        }
+      ],
+      "challenge": "Add a second Badge under the first one.",
+      "comments": [
+        "Define a small reusable component.",
+        "Return its interface.",
+        "End the Badge function.",
+        "Define the app component.",
+        "Place the badge inside the app.",
+        "End the App function."
+      ],
+      "demo": [
+        "React learner",
+        "Add badge",
+        "Remove badge"
+      ],
+      "quiz": [
+        {
+          "question": "Which is a valid component tag?",
+          "options": [
+            "badge",
+            "<Badge />",
+            "{Badge}"
+          ],
+          "answer": 1,
+          "feedback": "The uppercase name tells React this is your component."
+        },
+        {
+          "question": "Can one component appear twice?",
+          "options": [
+            "Yes",
+            "Only if it is copied into a new file",
+            "Only after reloading the app"
+          ],
+          "answer": 0,
+          "feedback": "Each tag places another instance of the same component."
+        },
+        {
+          "question": "What should a component with one clear job look like?",
+          "options": [
+            "An entire website in one file",
+            "A folder of images",
+            "A reusable piece such as a profile card"
+          ],
+          "answer": 2,
+          "feedback": "A clear job makes the piece easier to reuse and understand."
+        }
+      ]
+    },
+    "setup": {
+      "title": "Start a React project with Vite",
+      "explanation": "Vite gives you a starter project and a development server so you can see edits in the browser quickly. It is like a workshop with the tools already on the table. After installing Node.js, run the setup commands, then open the local address printed in your terminal. The entry file uses createRoot to connect React to the root element in your HTML.",
+      "diagramSteps": [
+        {
+          "label": "Create the project",
+          "description": "Generate a React starter with the Vite command."
+        },
+        {
+          "label": "Install and run",
+          "description": "Use npm install, then npm run dev."
+        },
+        {
+          "label": "Mount React",
+          "description": "The entry file attaches the app to the HTML root element."
+        }
+      ],
+      "challenge": "Change the heading in /App.js, then trace how /index.js displays it.",
+      "comments": [
+        "Generate a Vite project with the React template.",
+        "Enter the project folder.",
+        "Install dependencies and select React 18.",
+        "Start the Vite development server.",
+        "Import the React 18 root API.",
+        "Import the main component.",
+        "Find the HTML root and render the app.",
+        "Define the first screen.",
+        "Return an editable heading.",
+        "Close the App function."
+      ],
+      "demo": [
+        "Hello, Vite!",
+        "Edit the heading",
+        "Reset heading"
+      ],
+      "quiz": [
+        {
+          "question": "Which command starts Vite’s development server from the project folder?",
+          "options": [
+            "npm run dev",
+            "npm install",
+            "npm create vite@latest"
+          ],
+          "answer": 0,
+          "feedback": "npm run dev runs the dev script in the generated project."
+        },
+        {
+          "question": "What does createRoot receive?",
+          "options": [
+            "A JSX tag",
+            "An existing DOM element",
+            "A CSS selector string"
+          ],
+          "answer": 1,
+          "feedback": "Pass the DOM element where React will manage the interface."
+        },
+        {
+          "question": "Which starter file contains the HTML root element?",
+          "options": [
+            "App.jsx",
+            "package.json",
+            "index.html"
+          ],
+          "answer": 2,
+          "feedback": "The entry script mounts React into the element declared in index.html."
+        }
+      ]
+    },
+    "jsx": {
+      "title": "Write JSX and embed expressions",
+      "explanation": "JSX lets you describe an interface with HTML-like tags inside JavaScript. Think of it as a greeting card template with blanks you can fill from your data. Use curly braces for JavaScript expressions and className for a CSS class. Close every tag and wrap sibling elements in a parent or a fragment.",
+      "diagramSteps": [
+        {
+          "label": "Write markup",
+          "description": "Describe the screen with JSX tags."
+        },
+        {
+          "label": "Fill the blanks",
+          "description": "JavaScript evaluates expressions inside braces."
+        },
+        {
+          "label": "Render the result",
+          "description": "React uses those values to display the interface."
+        }
+      ],
+      "challenge": "Add a second paragraph that shows the name in uppercase.",
+      "comments": [
+        "Define a component.",
+        "Store the learner’s name.",
+        "Use a CSS class and insert the name with braces.",
+        "Close the component."
+      ],
+      "demo": [
+        "Your name",
+        "Learner",
+        "Hello, {{name}}!"
+      ],
+      "quiz": [
+        {
+          "question": "How do you insert a JavaScript variable into JSX text?",
+          "options": [
+            "[name]",
+            "{name}",
+            "\"name\""
+          ],
+          "answer": 1,
+          "feedback": "Curly braces switch from JSX markup to a JavaScript expression."
+        },
+        {
+          "question": "How do you attach a CSS class in JSX?",
+          "options": [
+            "className=\"card\"",
+            "style=\"card\"",
+            "css=\"card\""
+          ],
+          "answer": 0,
+          "feedback": "className is the React prop for the element’s CSS classes."
+        },
+        {
+          "question": "How can you group siblings without adding a DOM wrapper?",
+          "options": [
+            "Put them in parentheses only",
+            "Use an unclosed div",
+            "Use a fragment"
+          ],
+          "answer": 2,
+          "feedback": "A fragment groups JSX while leaving the DOM structure unchanged."
+        }
+      ]
+    },
+    "lists": {
+      "title": "Render lists with stable keys",
+      "explanation": "Use map to turn an array of data into an array of JSX elements. Give each item a stable key, usually its ID, so React can recognize the same item after you move it. Think of a library tracking books by barcode even as they move between shelves. Keys only need to be unique among siblings in the same list.",
+      "diagramSteps": [
+        {
+          "label": "Start with data",
+          "description": "Each object has an ID and a label."
+        },
+        {
+          "label": "Map the array",
+          "description": "Return one JSX element for each object."
+        },
+        {
+          "label": "Match by key",
+          "description": "React can match the same siblings across renders."
+        }
+      ],
+      "challenge": "Add a third fruit with its own ID and display its name.",
+      "comments": [
+        "Define the component that owns the list.",
+        "Give each fruit a stable identifier.",
+        "Give the pear a key that stays with it.",
+        "Give the apple its own key.",
+        "Close the data array.",
+        "Map each fruit to a keyed list item.",
+        "Close the component."
+      ],
+      "demo": [
+        "Pear",
+        "Apple",
+        "Orange",
+        "Reverse order"
+      ],
+      "quiz": [
+        {
+          "question": "Which key is best if items can move?",
+          "options": [
+            "A fresh random number",
+            "The current position",
+            "The item’s persistent ID"
+          ],
+          "answer": 2,
+          "feedback": "The persistent ID stays the same when the item moves."
+        },
+        {
+          "question": "Where must keys be unique?",
+          "options": [
+            "Among siblings in the same list",
+            "Across the entire internet",
+            "Across all files in a project"
+          ],
+          "answer": 0,
+          "feedback": "React matches sibling elements within their parent."
+        },
+        {
+          "question": "What can map return here?",
+          "options": [
+            "The existing DOM nodes",
+            "One JSX element per array item",
+            "Only a number"
+          ],
+          "answer": 1,
+          "feedback": "Each callback can turn one piece of data into an element."
+        }
+      ]
+    },
+    "virtual-dom": {
+      "title": "How React updates the DOM",
+      "explanation": "The DOM is the browser’s tree of the elements on a page. React builds a lightweight description of the next interface and compares it with the previous one to work out what changed. Think of checking a revised shopping list and replacing only the groceries that differ. A component can render again even if some or all of its DOM nodes stay untouched.",
+      "diagramSteps": [
+        {
+          "label": "Trigger",
+          "description": "A click requests a state change."
+        },
+        {
+          "label": "Render and compare",
+          "description": "React calculates the next interface and compares it with the previous one."
+        },
+        {
+          "label": "Commit",
+          "description": "React applies the necessary changes to the browser DOM."
+        }
+      ],
+      "challenge": "Change the increment so each press adds two.",
+      "comments": [
+        "Import the hook that remembers the current count.",
+        "Define the counter app.",
+        "Start with a count of zero.",
+        "Return the interface as JSX.",
+        "Group the heading and button.",
+        "Render a heading whose text stays fixed.",
+        "Request an update and show the current count.",
+        "Close the main region.",
+        "Finish the JSX return.",
+        "Close the component."
+      ],
+      "demo": [
+        "This heading stays the same.",
+        "Increment",
+        "Count"
+      ],
+      "quiz": [
+        {
+          "question": "What is the browser DOM?",
+          "options": [
+            "An npm command",
+            "The browser’s tree of page elements",
+            "A React hook"
+          ],
+          "answer": 1,
+          "feedback": "The DOM represents the document currently displayed in the browser."
+        },
+        {
+          "question": "When does React apply DOM changes?",
+          "options": [
+            "During the commit phase",
+            "As soon as a function is defined",
+            "Only on a full reload"
+          ],
+          "answer": 0,
+          "feedback": "Render calculates the next interface. Commit applies the necessary changes."
+        },
+        {
+          "question": "Does React replace the whole page whenever a component renders?",
+          "options": [
+            "Always",
+            "Only when the component contains text",
+            "No, it applies needed changes"
+          ],
+          "answer": 2,
+          "feedback": "If elements stayed the same, their DOM nodes can stay in place."
+        }
+      ]
+    },
+    "component-types": {
+      "title": "Function and class components",
+      "explanation": "A function component is a JavaScript function that returns JSX. A class component extends React’s Component class and returns its JSX from a render method. Think of two recipe formats that cook the same meal. Functions are the usual choice for new React code, while classes are useful to recognize in existing projects.",
+      "diagramSteps": [
+        {
+          "label": "Choose a definition",
+          "description": "Write a function or extend Component."
+        },
+        {
+          "label": "Produce JSX",
+          "description": "Return JSX from the function or from the class’s render method."
+        },
+        {
+          "label": "Display the output",
+          "description": "React can use either component with the same tag syntax."
+        }
+      ],
+      "challenge": "Convert LegacyGreeting into a function that displays the same heading.",
+      "comments": [
+        "Import the base class used in older React code.",
+        "Define a function component.",
+        "Return the function component’s output.",
+        "End the function.",
+        "Define a class component.",
+        "Return the class component’s output from render.",
+        "End the class.",
+        "Compose both components in App.",
+        "Return a shared container with both greetings.",
+        "End App."
+      ],
+      "demo": [
+        "Function",
+        "Class",
+        "Hello from a function!",
+        "Hello from a class!"
+      ],
+      "quiz": [
+        {
+          "question": "Where does a React class component return its JSX?",
+          "options": [
+            "The constructor",
+            "render()",
+            "setState()"
+          ],
+          "answer": 1,
+          "feedback": "React calls the render method to calculate the UI for a class component."
+        },
+        {
+          "question": "Which form is the usual choice for new components?",
+          "options": [
+            "Plain JavaScript functions returning JSX",
+            "Classes inheriting from the DOM",
+            "JSON files"
+          ],
+          "answer": 0,
+          "feedback": "Functions are the usual starting point and support hooks."
+        },
+        {
+          "question": "How are both forms used in JSX?",
+          "options": [
+            "Only the class can be a tag",
+            "Call the class with new",
+            "Use their uppercase name as a tag"
+          ],
+          "answer": 2,
+          "feedback": "The parent can use either component type with the same tag syntax."
+        }
+      ]
+    },
+    "props": {
+      "title": "Pass data with props",
+      "explanation": "Props are values a parent component passes into a child component. They are like the fields on an order slip that tells a kitchen what meal to prepare. In a function component, you can pull out named values by destructuring the props object. Treat props as read-only and let the parent pass new values when something should change.",
+      "diagramSteps": [
+        {
+          "label": "Parent supplies data",
+          "description": "Add attributes to the child’s JSX tag."
+        },
+        {
+          "label": "Child reads props",
+          "description": "Read the values from the props object."
+        },
+        {
+          "label": "Child renders",
+          "description": "The same component can show different content for different inputs."
+        }
+      ],
+      "challenge": "Add a second Profile with a different name and level.",
+      "comments": [
+        "Receive two named props in the Profile component.",
+        "Put the values into the interface.",
+        "End Profile.",
+        "Define the parent component.",
+        "Supply values using JSX attributes.",
+        "End App."
+      ],
+      "demo": [
+        "Name",
+        "Level",
+        "Maya",
+        "Beginner",
+        "Practicing"
+      ],
+      "quiz": [
+        {
+          "question": "Which direction do props travel?",
+          "options": [
+            "Child to parent automatically",
+            "Parent to child",
+            "From the DOM to Redux"
+          ],
+          "answer": 1,
+          "feedback": "The parent gives the child its inputs when it renders the child."
+        },
+        {
+          "question": "Should a child change its props directly?",
+          "options": [
+            "Only strings",
+            "Yes, if they came from a parent",
+            "No, treat them as read-only"
+          ],
+          "answer": 2,
+          "feedback": "The parent can send new props when it updates its own data."
+        },
+        {
+          "question": "Can the same component show different names?",
+          "options": [
+            "Yes, by receiving different props",
+            "Only if you duplicate its definition",
+            "Only with two separate apps"
+          ],
+          "answer": 0,
+          "feedback": "Props let the same component definition render different information."
+        }
+      ]
+    },
+    "composition": {
+      "title": "Compose interfaces with children",
+      "explanation": "Composition means building a larger interface by putting smaller components together. The children prop contains the JSX you place between a component’s opening and closing tags. Think of a picture frame that can hold any photo that fits. Keeping the frame separate lets the parent decide what goes inside it.",
+      "diagramSteps": [
+        {
+          "label": "Build a shell",
+          "description": "A component sets up the shared layout."
+        },
+        {
+          "label": "Nest content",
+          "description": "The parent places JSX inside the component tags."
+        },
+        {
+          "label": "Render children",
+          "description": "The shell inserts the content where it reads children."
+        }
+      ],
+      "challenge": "Place a small heading and a paragraph inside Panel.",
+      "comments": [
+        "Receive the nested content through children.",
+        "Return the shared layout.",
+        "Draw a frame with a border and padding.",
+        "Insert whatever JSX the parent supplied.",
+        "Close the frame.",
+        "Finish the JSX return.",
+        "End Panel.",
+        "Define the parent app.",
+        "Nest a paragraph inside the frame.",
+        "End App."
+      ],
+      "demo": [
+        "Note",
+        "Checklist",
+        "Bring a small idea to explore.",
+        "Create a component",
+        "Pass it some content"
+      ],
+      "quiz": [
+        {
+          "question": "Where does children get its value?",
+          "options": [
+            "From markup between the component tags",
+            "From the CSS file",
+            "From the component name"
+          ],
+          "answer": 0,
+          "feedback": "React passes nested JSX as the children prop."
+        },
+        {
+          "question": "Why use a shared panel?",
+          "options": [
+            "To make every panel contain the same text",
+            "To reuse layout with different content",
+            "To avoid passing any props"
+          ],
+          "answer": 1,
+          "feedback": "Composition keeps layout in one component and allows the parent to vary its contents."
+        },
+        {
+          "question": "Can children include another component?",
+          "options": [
+            "Only a string can be a child",
+            "Only if it is a class",
+            "Yes"
+          ],
+          "answer": 2,
+          "feedback": "Nested JSX can include text, HTML-like elements, and React components."
+        }
+      ]
+    },
+    "state-vs-props": {
+      "title": "State and props",
+      "explanation": "Props are inputs a component receives from its parent. State is information React remembers for a component between renders. Think of a scoreboard whose organizer sets how many points a goal is worth, while the board remembers the score. Use a state setter to request a new render and have the parent pass new props when an input changes.",
+      "diagramSteps": [
+        {
+          "label": "Parent chooses step",
+          "description": "The parent keeps the point value in its own state."
+        },
+        {
+          "label": "Child receives props",
+          "description": "Counter receives the label and the value of step."
+        },
+        {
+          "label": "Click updates score",
+          "description": "The child changes its count and renders the new score."
+        }
+      ],
+      "challenge": "Add a step of five to the selector. Confirm that switching the step leaves the current score alone.",
+      "demo": [
+        "Score",
+        "Step"
+      ],
+      "quiz": [
+        {
+          "question": "Who supplies step to Counter?",
+          "options": [
+            "Counter itself",
+            "The parent component",
+            "The browser"
+          ],
+          "answer": 1,
+          "feedback": "The parent passes step as an attribute on the Counter tag."
+        },
+        {
+          "question": "Which value belongs to the child’s state?",
+          "options": [
+            "The score",
+            "The title of the page",
+            "The step prop"
+          ],
+          "answer": 0,
+          "feedback": "Counter owns its count and updates it with setCount."
+        },
+        {
+          "question": "How do you change a prop for the child?",
+          "options": [
+            "Assign to the prop in the child",
+            "Edit the DOM directly",
+            "Have the parent render with a new value"
+          ],
+          "answer": 2,
+          "feedback": "Props are inputs. A parent update can supply a different value on the next render."
+        }
+      ],
+      "comments": [
+        "Import the APIs this example uses.",
+        "Receive the label and step as props.",
+        "Keep the child’s count in state.",
+        "Add the supplied step to the previous count.",
+        "Close the current block.",
+        "Define the demo component and its default labels.",
+        "Keep the selected step in the parent’s state.",
+        "Return the JSX for the interface.",
+        "Group the controls and their output.",
+        "Update the step when the selection changes.",
+        "Make one point available as a step.",
+        "Make two points available as a step.",
+        "Close this JSX element.",
+        "Pass the parent’s current step into Counter.",
+        "Close this JSX element.",
+        "Close the current expression.",
+        "Close the current block."
+      ]
+    },
+    "state-updates": {
+      "title": "Update state in functions and classes",
+      "explanation": "Use useState in function components and this.setState in class components. If the new value depends on the old one, pass a function that receives the previous state. Think of queueing two bank deposits, where each starts with the balance after the previous deposit. A useState setter replaces its value, while a class setState shallowly merges the top-level fields returned by the update.",
+      "diagramSteps": [
+        {
+          "label": "Click a counter",
+          "description": "The handler requests a state update."
+        },
+        {
+          "label": "Read the previous value",
+          "description": "React gives the updater the value from the update queue."
+        },
+        {
+          "label": "Render the result",
+          "description": "The function reads count, or the class reads this.state.count."
+        }
+      ],
+      "challenge": "Make the function counter add two while the class counter still adds one.",
+      "demo": [
+        "Function",
+        "Class"
+      ],
+      "quiz": [
+        {
+          "question": "What should you pass if the next count depends on the previous count?",
+          "options": [
+            "An updater function",
+            "The button node",
+            "The original initial state"
+          ],
+          "answer": 0,
+          "feedback": "React calls the updater with the relevant previous value."
+        },
+        {
+          "question": "Which API updates a class component?",
+          "options": [
+            "useState inside render",
+            "this.setState",
+            "Assigning this.state.count in a click handler"
+          ],
+          "answer": 1,
+          "feedback": "Class components ask React to update by calling this.setState."
+        },
+        {
+          "question": "What does a useState setter do when passed an object?",
+          "options": [
+            "Deeply merges every property",
+            "Only changes existing keys",
+            "Replaces that state value"
+          ],
+          "answer": 2,
+          "feedback": "Make an explicit copy of any object fields you want to keep."
+        }
+      ],
+      "comments": [
+        "Import the APIs this example uses.",
+        "Define a function component for one counter.",
+        "Start its count at zero.",
+        "Use the pending count to calculate the next one.",
+        "Close the current block.",
+        "Define the equivalent class component.",
+        "Start the class state with a count of zero.",
+        "Return a partial state object from the class updater.",
+        "React calls render to compute the class interface.",
+        "Read the label from props and count from state.",
+        "Close the current block.",
+        "Close the current block.",
+        "Define the demo component and its default labels.",
+        "Show the two independently managed counters.",
+        "Close the current block."
+      ]
+    },
+    "state-effects": {
+      "title": "useState and useEffect",
+      "explanation": "useState remembers values such as whether a timer is running. useEffect synchronizes a component with something outside React, such as the browser’s timer. Think of starting a kitchen timer and switching it off before you leave. The returned cleanup runs before the effect starts again with changed dependencies and when the component is removed.",
+      "diagramSteps": [
+        {
+          "label": "Change running",
+          "description": "Click Start to request a state update."
+        },
+        {
+          "label": "Set up the effect",
+          "description": "The effect starts an interval when running is true."
+        },
+        {
+          "label": "Clean up",
+          "description": "Pausing or leaving calls clearInterval to stop the old timer."
+        }
+      ],
+      "challenge": "Add a Reset button that sets seconds back to zero.",
+      "demo": [
+        "Start timer",
+        "Pause timer",
+        "Seconds"
+      ],
+      "quiz": [
+        {
+          "question": "Which job belongs in the effect here?",
+          "options": [
+            "Creating and clearing the interval",
+            "Formatting the number",
+            "Reading the button text"
+          ],
+          "answer": 0,
+          "feedback": "The interval is an external resource that needs setup and cleanup."
+        },
+        {
+          "question": "What should the effect return for cleanup?",
+          "options": [
+            "The number of seconds",
+            "A function that clears the interval",
+            "An async promise"
+          ],
+          "answer": 1,
+          "feedback": "React calls the returned function on cleanup."
+        },
+        {
+          "question": "Why is seconds absent from the dependency list?",
+          "options": [
+            "Effects ignore state",
+            "Because seconds never changes",
+            "The updater reads the previous value without closing over seconds"
+          ],
+          "answer": 2,
+          "feedback": "The functional updater lets the effect use only running from render."
+        }
+      ],
+      "comments": [
+        "Import the APIs this example uses.",
+        "Define the demo component and its default labels.",
+        "Remember the number of seconds elapsed.",
+        "Start with the timer paused.",
+        "Set up external work in an effect.",
+        "Skip interval setup while the timer is paused.",
+        "Queue an increment every second.",
+        "Clear the interval when the effect cleans up.",
+        "Run again when running changes.",
+        "Return the JSX for the interface.",
+        "Group the controls and their output.",
+        "Toggle whether the timer is running.",
+        "Show the action available in this state.",
+        "Close this JSX element.",
+        "Display the current number of seconds.",
+        "Close this JSX element.",
+        "Close the current expression.",
+        "Close the current block."
+      ]
+    },
+    "refs": {
+      "title": "useRef and DOM access",
+      "explanation": "useRef gives you a small container whose current value survives renders. React can place a DOM element in it so you can call browser methods like focus. Think of a bookmark that lets you jump back to a specific spot. Changing current does not request a render, so visible values belong in state.",
+      "diagramSteps": [
+        {
+          "label": "Create a ref",
+          "description": "Start with current set to null."
+        },
+        {
+          "label": "Attach the ref",
+          "description": "React sets current to the input after it is available."
+        },
+        {
+          "label": "Use the element",
+          "description": "A button handler calls focus on the input."
+        }
+      ],
+      "challenge": "Add a second button that selects the text already in the input.",
+      "demo": [
+        "Your name",
+        "Focus the field"
+      ],
+      "quiz": [
+        {
+          "question": "Where is the input DOM element stored?",
+          "options": [
+            "In ref.current",
+            "In labels[0]",
+            "In the onClick result"
+          ],
+          "answer": 0,
+          "feedback": "React assigns the input node to the ref’s current property."
+        },
+        {
+          "question": "Does writing to current request a render?",
+          "options": [
+            "Yes, immediately",
+            "No",
+            "Only if it is an input"
+          ],
+          "answer": 1,
+          "feedback": "A ref is a mutable container. State drives visible updates."
+        },
+        {
+          "question": "When should you call focus in this example?",
+          "options": [
+            "While reading the JSX",
+            "Every time the app file is imported",
+            "Inside the button’s event handler"
+          ],
+          "answer": 2,
+          "feedback": "The handler runs after the DOM element has been attached."
+        }
+      ],
+      "comments": [
+        "Import the APIs this example uses.",
+        "Define the demo component and its default labels.",
+        "Make a ref with no DOM node initially.",
+        "Return the JSX for the interface.",
+        "Group the controls and their output.",
+        "Let React assign the input to current.",
+        "Focus the input when it is available.",
+        "Close this JSX element.",
+        "Close the current expression.",
+        "Close the current block."
+      ]
+    },
+    "memoization": {
+      "title": "useMemo and useCallback",
+      "explanation": "useMemo caches a calculation result while its dependencies are unchanged. useCallback keeps a function reference stable under the same condition. Think of keeping a sorted shopping list and reusing the same instructions for clearing it. Use these hooks where repeated work or changing references matter, and include every reactive dependency the calculation or callback reads.",
+      "diagramSteps": [
+        {
+          "label": "Type a search",
+          "description": "The query changes and useMemo filters the fruit again."
+        },
+        {
+          "label": "Toggle the note",
+          "description": "The unrelated state changes while the query stays the same."
+        },
+        {
+          "label": "Reuse the callback",
+          "description": "The memoized button receives the same function reference."
+        }
+      ],
+      "challenge": "Change the filter so fruit matches only when its name starts with your search.",
+      "demo": [
+        "Find a fruit",
+        "Clear filter",
+        "Toggle note",
+        "Filter by typing",
+        "Apple",
+        "Pear",
+        "Plum"
+      ],
+      "quiz": [
+        {
+          "question": "Which hook caches the filtered array?",
+          "options": [
+            "useRef",
+            "useMemo",
+            "useCallback"
+          ],
+          "answer": 1,
+          "feedback": "useMemo stores the return value of the calculation between relevant renders."
+        },
+        {
+          "question": "What does useCallback cache?",
+          "options": [
+            "A function reference",
+            "Its return value",
+            "The last click event"
+          ],
+          "answer": 0,
+          "feedback": "React returns the same function reference while its dependencies stay the same."
+        },
+        {
+          "question": "Why is query an input to the memoized filter?",
+          "options": [
+            "Dependencies are arbitrary",
+            "Only arrays can be cached",
+            "A new query can change the matches"
+          ],
+          "answer": 2,
+          "feedback": "React must recalculate whenever the query feeding the filter changes."
+        }
+      ],
+      "comments": [
+        "Import the APIs this example uses.",
+        "Wrap the button in memo so unchanged props can skip work.",
+        "Forward the function prop as the click handler.",
+        "Close the current block.",
+        "Keep the default labels array stable across renders.",
+        "Define the demo component and its default labels.",
+        "Keep the entered search text.",
+        "Track an unrelated UI toggle.",
+        "Cache a derived list with useMemo.",
+        "Filter the fruits against the trimmed query.",
+        "Recalculate when the fruit labels or query change.",
+        "Close the current expression.",
+        "Keep the same clear handler. The setter is stable.",
+        "Return the JSX for the interface.",
+        "Group the controls and their output.",
+        "Update the query whenever the input changes.",
+        "Pass the cached function to the memoized component.",
+        "Toggle the note without changing the query.",
+        "Render the note when its flag is true.",
+        "Map the matching fruit into keyed items.",
+        "Close this JSX element.",
+        "Close the current expression.",
+        "Close the current block."
+      ]
+    },
+    "context": {
+      "title": "Share a theme with useContext",
+      "explanation": "Context makes a value available to components below a matching provider. Think of it as the lighting setting for a room that everyone inside can see. useContext reads the nearest provider above the component, and readers get a new value when the provider changes. This course’s header also reads its theme through Context, with Redux Toolkit remembering the preference.",
+      "diagramSteps": [
+        {
+          "label": "Create Context",
+          "description": "Give Theme a default value for readers outside any provider."
+        },
+        {
+          "label": "Provide the current theme",
+          "description": "The parent stores a value and passes it to Theme.Provider."
+        },
+        {
+          "label": "Read below it",
+          "description": "Preview reads the value with useContext and changes its colors."
+        }
+      ],
+      "challenge": "Add a third high-contrast theme. Cycle through light, dark, and high contrast.",
+      "demo": [
+        "Toggle demo theme",
+        "Light theme",
+        "Dark theme"
+      ],
+      "quiz": [
+        {
+          "question": "Where does useContext read from?",
+          "options": [
+            "The nearest matching provider above the reader",
+            "The next sibling",
+            "The last provider declared in source order"
+          ],
+          "answer": 0,
+          "feedback": "The component tree determines which provider supplies the value."
+        },
+        {
+          "question": "What happens if no provider wraps the reader?",
+          "options": [
+            "React uses the last clicked value",
+            "React uses the Context default",
+            "React always throws"
+          ],
+          "answer": 1,
+          "feedback": "The createContext argument is the fallback outside providers."
+        },
+        {
+          "question": "What causes Preview to update when the theme changes?",
+          "options": [
+            "The button’s CSS class",
+            "Reloading the app",
+            "The provider receives a new value"
+          ],
+          "answer": 2,
+          "feedback": "A Context consumer receives updates from its provider."
+        }
+      ],
+      "comments": [
+        "Import the APIs this example uses.",
+        "Create Context with a light fallback.",
+        "Define the component that reads the theme.",
+        "Read from the nearest Theme provider.",
+        "Check which palette to use.",
+        "Choose the preview’s background from the palette.",
+        "Set readable text colors and show the theme name.",
+        "Close the current block.",
+        "Define the demo component and its default labels.",
+        "Keep the active theme in state.",
+        "Switch to the other theme on a click.",
+        "Return the JSX for the interface.",
+        "Give descendants the current theme.",
+        "Wire the toggle to a button.",
+        "Render a reader inside the provider.",
+        "Close this JSX element.",
+        "Close the current expression.",
+        "Close the current block."
+      ]
+    },
+    "custom-hooks": {
+      "title": "Extract a custom hook with Axios",
+      "explanation": "A custom hook is a function that starts with use and shares logic that calls other hooks. Think of packaging the steps for ordering a meal so different counters can follow the same recipe. Here useTodo asks JSONPlaceholder for a task with Axios and returns the request status and data. Each component that calls the hook gets its own state, and cleanup cancels an obsolete request.",
+      "diagramSteps": [
+        {
+          "label": "Pass a task ID",
+          "description": "The component calls useTodo with the selected ID."
+        },
+        {
+          "label": "Request the task",
+          "description": "The effect starts Axios and records loading, success, or failure."
+        },
+        {
+          "label": "Return the result",
+          "description": "The hook exposes the current result and cancels an older request when the ID changes."
+        }
+      ],
+      "challenge": "Extend the Next task button to cycle through five IDs instead of three.",
+      "demo": [
+        "Next task",
+        "Loading…",
+        "Request failed.",
+        "Task"
+      ],
+      "quiz": [
+        {
+          "question": "What can the custom hook share?",
+          "options": [
+            "The recipe for requesting a task",
+            "One automatically shared state value for all callers",
+            "Only a piece of JSX"
+          ],
+          "answer": 0,
+          "feedback": "Each call follows the same logic with separate hook state."
+        },
+        {
+          "question": "What is data in the Axios result?",
+          "options": [
+            "The HTTP method",
+            "The response body parsed by Axios",
+            "A browser element"
+          ],
+          "answer": 1,
+          "feedback": "Axios places the response body on response.data."
+        },
+        {
+          "question": "Why pass a signal to the request?",
+          "options": [
+            "To make the browser wait forever",
+            "To set the task’s title",
+            "So cleanup can cancel work for an old ID"
+          ],
+          "answer": 2,
+          "feedback": "Cleanup aborts requests that are no longer relevant."
+        }
+      ],
+      "comments": [
+        "Import the APIs this example uses.",
+        "Import the APIs this example uses.",
+        "Define a custom hook that receives a task ID.",
+        "Give each call its own result state.",
+        "Set up external work in an effect.",
+        "Create a cancel controller for this run.",
+        "Put the awaiting code in an inner function.",
+        "Show loading as the request starts.",
+        "Try the network request and handle failures below.",
+        "Request a task and read the Axios response body.",
+        "Connect the request to the cancel controller.",
+        "Close the current block.",
+        "Save the response if the request is still active.",
+        "Handle a failure from the request.",
+        "Show the error unless cleanup canceled the request.",
+        "Close the current block.",
+        "Close the current block.",
+        "Start the request from inside the effect.",
+        "Return the JSX for the interface.",
+        "Repeat the effect when the selected ID changes.",
+        "Expose the result to callers.",
+        "Close the current block.",
+        "Define the demo component and its default labels.",
+        "Remember which task is selected.",
+        "Request data by calling the custom hook.",
+        "Pick the task title or an appropriate status message.",
+        "Cycle to the next task on a click.",
+        "Announce the status and task when they change.",
+        "Close the current block."
+      ]
+    },
+    "rest-spread": {
+      "title": "Collect with rest and copy with spread",
+      "explanation": "Rest gathers the remaining values during destructuring, while spread opens up an object or a set of props. Think of gathering the leftover recipe cards into an envelope, then laying them out again on a new table. Spread helps you copy the top level of a state object before changing a field. Copy nested objects too if you change something inside them.",
+      "diagramSteps": [
+        {
+          "label": "Collect remaining props",
+          "description": "Badge keeps children and puts the remaining attributes in one object."
+        },
+        {
+          "label": "Forward the attributes",
+          "description": "JSX spread passes type and onClick to the actual button."
+        },
+        {
+          "label": "Copy and update",
+          "description": "Object spread keeps rank while the updater changes points."
+        }
+      ],
+      "challenge": "Set rank to silver when the learner reaches three points.",
+      "demo": [
+        "Add point",
+        "Points",
+        "Bronze",
+        "Silver"
+      ],
+      "quiz": [
+        {
+          "question": "What does rest do in the Badge parameter?",
+          "options": [
+            "Copies the button node",
+            "Collects props other than children",
+            "Mutates the component state"
+          ],
+          "answer": 1,
+          "feedback": "The remaining props are gathered into attributes."
+        },
+        {
+          "question": "What does spreading previous into a new object copy?",
+          "options": [
+            "The top-level fields",
+            "The whole app",
+            "Every nested object independently"
+          ],
+          "answer": 0,
+          "feedback": "Spread is a shallow copy. Nested objects keep their original references unless copied too."
+        },
+        {
+          "question": "Why write points after ...previous?",
+          "options": [
+            "Because points must be declared last in the whole file",
+            "Because spread erases all values",
+            "The later value overrides the copied points"
+          ],
+          "answer": 2,
+          "feedback": "If the same key appears twice, the later value wins."
+        }
+      ],
+      "comments": [
+        "Import the APIs this example uses.",
+        "Pull out children and collect remaining props using rest.",
+        "Spread those props onto the native button.",
+        "Close the current block.",
+        "Define the demo component and its default labels.",
+        "Store points and rank in one object.",
+        "Copy the old object before changing points.",
+        "Return the JSX for the interface.",
+        "Group the controls and their output.",
+        "Pass the click handler through the Badge component.",
+        "Display both the updated points and the retained rank.",
+        "Close this JSX element.",
+        "Close the current expression.",
+        "Close the current block."
+      ]
+    },
+    "tailwind": {
+      "title": "Style a state change with Tailwind",
+      "explanation": "Tailwind gives you small CSS classes for jobs like spacing, rounded corners, and color. Think of choosing individual tiles from a sample board and combining them to make a pattern. In JSX, put the classes in className and select between complete class strings when state changes. The playground loads Tailwind’s browser CDN for the exercise, while this course site builds Tailwind with Vite.",
+      "diagramSteps": [
+        {
+          "label": "Choose a style",
+          "description": "The state decides which complete color string to use."
+        },
+        {
+          "label": "Combine utility classes",
+          "description": "The card uses spacing and corners alongside the selected colors."
+        },
+        {
+          "label": "Click to switch",
+          "description": "React renders the alternate class string."
+        }
+      ],
+      "challenge": "Change the highlighted style to emerald green and keep its text white.",
+      "demo": [
+        "Toggle emphasis",
+        "Tailwind card"
+      ],
+      "quiz": [
+        {
+          "question": "What does p-4 set?",
+          "options": [
+            "Padding",
+            "The fourth route",
+            "A prop value"
+          ],
+          "answer": 0,
+          "feedback": "p-4 adds padding on every side using Tailwind’s spacing scale."
+        },
+        {
+          "question": "Which attribute holds Tailwind classes in JSX?",
+          "options": [
+            "className",
+            "styleName",
+            "useClass"
+          ],
+          "answer": 0,
+          "feedback": "React passes className to the rendered element as CSS classes."
+        },
+        {
+          "question": "Why keep complete class names in the code?",
+          "options": [
+            "So JSX can turn them into state",
+            "So the Tailwind build can find them",
+            "So the card always uses the same color"
+          ],
+          "answer": 1,
+          "feedback": "Tailwind’s scanner recognizes complete class tokens in your source."
+        }
+      ],
+      "comments": [
+        "Import the APIs this example uses.",
+        "Define the demo component and its default labels.",
+        "Remember whether the card is emphasized.",
+        "Choose between two complete sets of color classes.",
+        "Return the JSX for the interface.",
+        "Combine the colors with spacing and corner utilities.",
+        "Apply utility classes for text size and weight.",
+        "Toggle emphasis and announce the pressed state.",
+        "Use a localized button label.",
+        "Close this JSX element.",
+        "Close this JSX element.",
+        "Close the current expression.",
+        "Close the current block."
+      ]
+    },
+    "controlled-forms": {
+      "title": "Handle events and validate controlled inputs",
+      "explanation": "React calls an event handler when something happens, such as a change or a form submission. In a controlled field, React state supplies the value and onChange keeps that state current. Think of a receptionist writing each answer on a form and checking it before accepting it. On submit, prevent the browser’s default navigation, validate the value, and show a result the learner can act on.",
+      "diagramSteps": [
+        {
+          "label": "Type a name",
+          "description": "onChange copies the new text into state."
+        },
+        {
+          "label": "Submit the form",
+          "description": "onSubmit prevents navigation and checks the trimmed name."
+        },
+        {
+          "label": "Show feedback",
+          "description": "The form reports success or explains how to fix the value."
+        }
+      ],
+      "challenge": "Disable Join when the trimmed name is empty, and retain validation when it is too short.",
+      "demo": [
+        "Display name",
+        "Join",
+        "Use at least 3 characters.",
+        "Saved"
+      ],
+      "quiz": [
+        {
+          "question": "What makes this input controlled?",
+          "options": [
+            "The label is visible",
+            "Its value comes from React state and onChange updates that state",
+            "The form has a button"
+          ],
+          "answer": 1,
+          "feedback": "React controls what is shown through the value prop."
+        },
+        {
+          "question": "What does preventDefault do during submit?",
+          "options": [
+            "Stops the browser’s default form submission",
+            "Clears the state",
+            "Makes every value valid"
+          ],
+          "answer": 0,
+          "feedback": "The handler can validate and respond without navigating away."
+        },
+        {
+          "question": "What belongs in the invalid result?",
+          "options": [
+            "Only a red border",
+            "The submitted name as if it were valid",
+            "A message explaining what to fix"
+          ],
+          "answer": 2,
+          "feedback": "Text feedback lets learners understand the error without depending on color."
+        }
+      ],
+      "comments": [
+        "Import the APIs this example uses.",
+        "Define the demo component and its default labels.",
+        "Store the display name as React state.",
+        "Store the message to show after submit.",
+        "Track whether the submitted value was invalid.",
+        "Define the submit event handler.",
+        "Prevent the browser’s default form submission.",
+        "Trim whitespace before validating the name.",
+        "Mark the field invalid if the cleaned name is too short.",
+        "Set a helpful validation message or a success message.",
+        "Close the current block.",
+        "Return the JSX for the interface.",
+        "Run the handler when the form submits.",
+        "Read from state, report validity, and write new text back on change.",
+        "Trigger form submission from this button.",
+        "Announce feedback after submitting.",
+        "Close this JSX element.",
+        "Close the current expression.",
+        "Close the current block."
+      ]
+    },
+    "uncontrolled-forms": {
+      "title": "Read uncontrolled fields with FormData",
+      "explanation": "An uncontrolled input lets the browser keep the current text. Give it a name so FormData can read it, and use defaultValue if you want starting text. Think of letting someone fill in a paper slip and reading it when they hand it over. Native rules such as required can validate simple fields before the submit handler runs.",
+      "diagramSteps": [
+        {
+          "label": "Give the browser a starting value",
+          "description": "defaultValue shows an initial fruit and the browser holds later edits."
+        },
+        {
+          "label": "Submit the form",
+          "description": "The browser checks required and passes the form to the handler."
+        },
+        {
+          "label": "Read by name",
+          "description": "FormData looks up fruit and the app echoes the result."
+        }
+      ],
+      "challenge": "Add a required favorite-color field named color and show the fruit and color together after submission.",
+      "demo": [
+        "Favorite fruit",
+        "Pear",
+        "Save",
+        "Saved"
+      ],
+      "quiz": [
+        {
+          "question": "Which prop sets only the starting text?",
+          "options": [
+            "defaultValue",
+            "value",
+            "onChange"
+          ],
+          "answer": 0,
+          "feedback": "defaultValue initializes an uncontrolled field while the browser manages later edits."
+        },
+        {
+          "question": "Which input attribute lets FormData find fruit?",
+          "options": [
+            "title",
+            "name",
+            "className"
+          ],
+          "answer": 1,
+          "feedback": "FormData uses the controls’ names as keys."
+        },
+        {
+          "question": "When do you read the value in this example?",
+          "options": [
+            "On every render",
+            "Only when declaring the function",
+            "When the form submits"
+          ],
+          "answer": 2,
+          "feedback": "The handler creates FormData from event.currentTarget, the form."
+        }
+      ],
+      "comments": [
+        "Import the APIs this example uses.",
+        "Define the demo component and its default labels.",
+        "Store the submission message in React.",
+        "Define what happens on form submission.",
+        "Prevent the browser’s default form submission.",
+        "Read fields from the form that received the event.",
+        "Retrieve the fruit field by name and display it.",
+        "Close the current block.",
+        "Return the JSX for the interface.",
+        "Run the handler when the form submits.",
+        "Use a named, required field with an initial value.",
+        "Trigger form submission from this button.",
+        "Announce the submitted value.",
+        "Close this JSX element.",
+        "Close the current expression.",
+        "Close the current block."
+      ]
+    },
+    "routes": {
+      "title": "Navigate with Routes, Link, and useParams",
+      "explanation": "Routes picks a screen from the current path, and each Route connects a path to an element. Link updates the route without requesting a new HTML document. Think of a library directory where an aisle contains a labeled slot for each book. A segment such as :bookId is captured by useParams, and this demo uses MemoryRouter so its navigation stays inside the lesson.",
+      "diagramSteps": [
+        {
+          "label": "Click a book link",
+          "description": "Link selects a path such as /books/2."
+        },
+        {
+          "label": "Match the route",
+          "description": "Routes compares the path with /books/:bookId."
+        },
+        {
+          "label": "Read the ID",
+          "description": "useParams exposes bookId so the detail screen can display it."
+        }
+      ],
+      "challenge": "Add a Book 3 link that opens the same details component with ID 3.",
+      "demo": [
+        "Catalog",
+        "Book 1",
+        "Book 2",
+        "Select a book.",
+        "Selected book"
+      ],
+      "quiz": [
+        {
+          "question": "Which element navigates within this router?",
+          "options": [
+            "Link",
+            "An image tag",
+            "Outlet without a route"
+          ],
+          "answer": 0,
+          "feedback": "Link tells React Router to update the location."
+        },
+        {
+          "question": "What is the value of bookId at /books/2?",
+          "options": [
+            "The number 2",
+            "The string \"2\"",
+            "The string \":bookId\""
+          ],
+          "answer": 1,
+          "feedback": "useParams returns the matched path segment as text."
+        },
+        {
+          "question": "Why use MemoryRouter in this demo?",
+          "options": [
+            "It stores routes in CSS",
+            "It fetches book details",
+            "It keeps navigation inside the embedded demo"
+          ],
+          "answer": 2,
+          "feedback": "It manages history in memory so the lesson URL stays in place."
+        }
+      ],
+      "comments": [
+        "Import the APIs this example uses.",
+        "Define the component for a single book.",
+        "Read the bookId matched by the route.",
+        "Render the ID with its label.",
+        "Close the current block.",
+        "Define the demo component and its default labels.",
+        "Return the JSX for the interface.",
+        "Keep this demo’s location in memory.",
+        "Give the navigation an accessible name.",
+        "Link to the catalog route.",
+        "Navigate to the first book’s path.",
+        "Navigate to the second book’s path.",
+        "Close this JSX element.",
+        "Let Routes choose which element matches.",
+        "Render the prompt at the catalog URL.",
+        "Match dynamic book IDs with a single route.",
+        "Close this JSX element.",
+        "Close this JSX element.",
+        "Close the current expression.",
+        "Close the current block."
+      ]
+    },
+    "nested-routes": {
+      "title": "Share a layout with nested routes and Outlet",
+      "explanation": "A nested route belongs under a parent route and can reuse its layout. Outlet is the spot where the child route appears inside that layout. Think of a binder whose cover stays the same as you turn to a different section. A route marked index appears at the parent’s exact path and relative links stay within its section.",
+      "diagramSteps": [
+        {
+          "label": "Match the parent",
+          "description": "The /dashboard route renders the navigation and layout."
+        },
+        {
+          "label": "Find the child",
+          "description": "The current path selects the index or settings route."
+        },
+        {
+          "label": "Render the Outlet",
+          "description": "The child appears below the shared navigation."
+        }
+      ],
+      "challenge": "Add a Help link and matching child route under the dashboard.",
+      "demo": [
+        "Dashboard",
+        "Overview",
+        "Settings",
+        "Here is your overview.",
+        "Here are your settings."
+      ],
+      "quiz": [
+        {
+          "question": "Where does the matched child render?",
+          "options": [
+            "In Outlet",
+            "In a second HTML document",
+            "Inside the path string"
+          ],
+          "answer": 0,
+          "feedback": "Outlet marks the location for the child’s element."
+        },
+        {
+          "question": "Which child is shown at /dashboard?",
+          "options": [
+            "The last declared child",
+            "The index route",
+            "Every child at once"
+          ],
+          "answer": 1,
+          "feedback": "The index route provides default child content at the parent’s path."
+        },
+        {
+          "question": "Where does the relative link settings lead?",
+          "options": [
+            "/settings",
+            "/dashboard",
+            "/dashboard/settings"
+          ],
+          "answer": 2,
+          "feedback": "The link resolves from the dashboard route context."
+        }
+      ],
+      "comments": [
+        "Import the APIs this example uses.",
+        "Define the layout shared by the child routes.",
+        "Return the JSX for the interface.",
+        "Group the controls and their output.",
+        "Show the parent dashboard title.",
+        "Name the dashboard navigation.",
+        "Link back to the exact parent route.",
+        "Link to settings relative to the dashboard.",
+        "Close this JSX element.",
+        "Insert the active child element here.",
+        "Close this JSX element.",
+        "Close the current expression.",
+        "Close the current block.",
+        "Define the demo component and its default labels.",
+        "Return the JSX for the interface.",
+        "Start the in-memory navigation at the dashboard.",
+        "Match a branch of the route tree.",
+        "Use Dashboard as the shared parent element.",
+        "Show the overview at the parent’s exact path.",
+        "Show settings in the same layout at its child path.",
+        "Close this JSX element.",
+        "Close this JSX element.",
+        "Close this JSX element.",
+        "Close the current expression.",
+        "Close the current block."
+      ]
+    },
+    "fetch-api": {
+      "title": "Load a user list with fetch",
+      "explanation": "An API is a service your app can ask for data, like a menu you request from a restaurant. Start the request from an effect using an inner async function. Check response.ok before reading JSON, because fetch can resolve even when the server sends a 404. Show loading, empty, and error states, and cancel obsolete requests in the cleanup.",
+      "diagramSteps": [
+        {
+          "label": "Start the request",
+          "description": "The effect sets loading and calls the JSONPlaceholder users endpoint."
+        },
+        {
+          "label": "Check the response",
+          "description": "Verify the HTTP status, then parse the JSON body."
+        },
+        {
+          "label": "Show the result",
+          "description": "Display users or an empty/error message, and cancel old requests on cleanup."
+        }
+      ],
+      "challenge": "Show the first six users instead of four, and confirm the error and retry controls still work.",
+      "demo": [
+        "Loading users…",
+        "Could not load users.",
+        "No users.",
+        "Retry",
+        "Simulate error"
+      ],
+      "quiz": [
+        {
+          "question": "What must you check after fetch resolves?",
+          "options": [
+            "The text color",
+            "response.ok",
+            "Whether useState returned a promise"
+          ],
+          "answer": 1,
+          "feedback": "An HTTP error can produce a response, so check the status explicitly."
+        },
+        {
+          "question": "Where does async belong?",
+          "options": [
+            "On the function called inside the effect",
+            "On the effect callback so it returns a promise",
+            "On the JSX elements"
+          ],
+          "answer": 0,
+          "feedback": "The effect can return cleanup directly while the inner function handles awaits."
+        },
+        {
+          "question": "What does the cleaner cancel?",
+          "options": [
+            "Every network request in the browser",
+            "The JSX list",
+            "The request created by this run of the effect"
+          ],
+          "answer": 2,
+          "feedback": "The controller and signal tie cleanup to a specific request."
+        }
+      ],
+      "comments": [
+        "Import the APIs this example uses.",
+        "Set the URL for the user list.",
+        "Define the demo component and its default labels.",
+        "Track a retry attempt and whether to request a missing user.",
+        "Start with a loading result.",
+        "Set up external work in an effect.",
+        "Create a cancel controller for this run.",
+        "Put the awaiting code in an inner function.",
+        "Show loading as the request starts.",
+        "Try the network request and handle failures below.",
+        "Use an invalid path when testing failure.",
+        "Fetch the chosen URL and attach a cancel signal.",
+        "Treat an unsuccessful HTTP status as an error.",
+        "Parse the JSON body as a user array.",
+        "Store the users only if the request is still current.",
+        "Handle a failure from the request.",
+        "Show the error unless cleanup canceled the request.",
+        "Close the current block.",
+        "Close the current block.",
+        "Start the async request from the effect.",
+        "Return the JSX for the interface.",
+        "Repeat the effect when the request changes.",
+        "Define how the learner can start a new request.",
+        "Increase the attempt and choose the endpoint mode.",
+        "Close the current block.",
+        "Return the JSX for the interface.",
+        "Group the controls and their output.",
+        "Retry the working endpoint.",
+        "Request the missing resource to practice error handling.",
+        "Group status changes for assistive technology.",
+        "Show the loading message while waiting.",
+        "Show a helpful message if the request fails.",
+        "Check whether a successful list has any items.",
+        "Render four users and key each row by its ID.",
+        "Use the empty message for a successful empty response.",
+        "Close this JSX element.",
+        "Close this JSX element.",
+        "Close the current expression.",
+        "Close the current block."
+      ]
+    },
+    "axios-api": {
+      "title": "Request API details with Axios",
+      "explanation": "Axios is an HTTP client that can share settings such as a base URL and a time limit. Think of ordering at a bakery you visit often, where you only need to name the item because the destination is already set. Axios parses the response body into data and rejects unsuccessful HTTP responses by default. Keep the same loading, error, and cleanup pattern you used with fetch.",
+      "diagramSteps": [
+        {
+          "label": "Select a user",
+          "description": "Changing the ID triggers the effect."
+        },
+        {
+          "label": "Call the configured client",
+          "description": "Axios joins the base URL with the user path and receives data."
+        },
+        {
+          "label": "Render the status",
+          "description": "Show details on success or a message on failure. Cancel a previous request when the ID changes."
+        }
+      ],
+      "challenge": "Add user 3 to the selector and retain the 999 option to test an error.",
+      "demo": [
+        "User ID",
+        "Loading…",
+        "Could not load this user.",
+        "Name",
+        "Email"
+      ],
+      "quiz": [
+        {
+          "question": "How do you read the parsed body from Axios?",
+          "options": [
+            "response.data",
+            "response.json()",
+            "response.ok"
+          ],
+          "answer": 0,
+          "feedback": "Axios supplies the response payload on data."
+        },
+        {
+          "question": "What does baseURL let you reuse?",
+          "options": [
+            "The loading text",
+            "The API’s common address",
+            "The ID of the first user"
+          ],
+          "answer": 1,
+          "feedback": "The instance reuses the common address and accepts a relative path."
+        },
+        {
+          "question": "What normally happens when Axios receives a 404?",
+          "options": [
+            "It always treats it as success",
+            "It reloads the browser",
+            "It rejects and your catch block can report the error"
+          ],
+          "answer": 2,
+          "feedback": "By default, unsuccessful HTTP statuses reject the request."
+        }
+      ],
+      "comments": [
+        "Import the APIs this example uses.",
+        "Import the APIs this example uses.",
+        "Create a reusable client with shared settings.",
+        "Set the address that prefixes requests.",
+        "End a slow request after eight seconds.",
+        "Close the current block.",
+        "Define the demo component and its default labels.",
+        "Remember the user ID as a string.",
+        "Start by showing loading.",
+        "Set up external work in an effect.",
+        "Create a cancel controller for this run.",
+        "Put the awaiting code in an inner function.",
+        "Show loading as the request starts.",
+        "Try the network request and handle failures below.",
+        "Request one user and destructure the parsed body.",
+        "Save the user if the request is still active.",
+        "Handle a failure from the request.",
+        "Show the error unless cleanup canceled the request.",
+        "Close the current block.",
+        "Close the current block.",
+        "Call the async function within the effect.",
+        "Return the JSX for the interface.",
+        "Repeat the effect when the selected ID changes.",
+        "Return the JSX for the interface.",
+        "Group the controls and their output.",
+        "Change the requested ID when the learner selects an option.",
+        "Offer two valid IDs and one error case.",
+        "Close this JSX element.",
+        "Group status changes for assistive technology.",
+        "Show name and email when the request succeeds.",
+        "Otherwise show the loading or error message.",
+        "Close this JSX element.",
+        "Close this JSX element.",
+        "Close the current expression.",
+        "Close the current block."
+      ]
+    },
+    "redux-flow": {
+      "title": "Follow store, actions, and reducers",
+      "explanation": "A Redux store keeps shared state in one place. An action describes what happened, and a reducer calculates the next state from the previous state and that action. Think of handing a clerk a request slip so they can update a shared inventory ledger. The UI dispatches the action and reads the updated store. Classic createStore appeared in older Redux examples, and this course uses Redux Toolkit’s configureStore.",
+      "diagramSteps": [
+        {
+          "label": "UI",
+          "description": "The learner clicks Receive notification."
+        },
+        {
+          "label": "Dispatch action",
+          "description": "The UI sends an action whose type is inbox/received."
+        },
+        {
+          "label": "Reducer",
+          "description": "The reducer returns a new object with a larger unread count."
+        },
+        {
+          "label": "Store",
+          "description": "The store keeps the result and notifies subscribers."
+        },
+        {
+          "label": "Updated UI",
+          "description": "The subscribed component reads and displays the new count."
+        }
+      ],
+      "challenge": "Make Receive notification represent a batch of two unread items. Clear inbox should still reset to zero.",
+      "demo": [
+        "Receive notification",
+        "Clear inbox",
+        "Unread"
+      ],
+      "quiz": [
+        {
+          "question": "What does an action describe?",
+          "options": [
+            "The entire next UI",
+            "What happened",
+            "The browser’s history"
+          ],
+          "answer": 1,
+          "feedback": "An action has a type describing an event. It can include extra data."
+        },
+        {
+          "question": "What should a plain reducer return when the action is unknown?",
+          "options": [
+            "The existing state",
+            "null",
+            "A random new object"
+          ],
+          "answer": 0,
+          "feedback": "Keeping the existing state expresses that the action changes nothing here."
+        },
+        {
+          "question": "Where does the UI send an action?",
+          "options": [
+            "To setTimeout",
+            "To a DOM event manually",
+            "To store.dispatch"
+          ],
+          "answer": 2,
+          "feedback": "dispatch hands the action to the store so it can run the reducer."
+        }
+      ],
+      "comments": [
+        "Import the APIs this example uses.",
+        "Import the APIs this example uses.",
+        "Start the inbox with nothing unread.",
+        "Take the current state and dispatched action.",
+        "Return a new object with one more unread item.",
+        "Return an empty count for the clear action.",
+        "Keep existing state for unrelated actions.",
+        "Close the current block.",
+        "Give Redux Toolkit the plain reducer and name the DevTools store.",
+        "Define the demo component and its default labels.",
+        "Subscribe to the store and read its unread count.",
+        "Return the JSX for the interface.",
+        "Group the controls and their output.",
+        "Dispatch the action describing a received notification.",
+        "Dispatch a different action to clear the inbox.",
+        "Display the updated unread count.",
+        "Close this JSX element.",
+        "Close the current expression.",
+        "Close the current block."
+      ]
+    },
+    "toolkit-slices": {
+      "title": "Create a slice and configure the store",
+      "explanation": "A slice groups one feature’s initial state with the updates it understands. Think of a drawer that keeps a form and the instructions for changing that form together. createSlice generates action creators and wraps its reducers with Immer, so edits to the draft become safe immutable updates. configureStore registers each slice under a key and sets up Redux DevTools support.",
+      "diagramSteps": [
+        {
+          "label": "Define a slice",
+          "description": "Name the feature, set its initial state, and describe its updates."
+        },
+        {
+          "label": "Register the reducer",
+          "description": "configureStore puts the slice under the points key."
+        },
+        {
+          "label": "Dispatch a generated action",
+          "description": "earned carries a payload and the slice updates total."
+        }
+      ],
+      "challenge": "Change the button to award five points and update its default label to match.",
+      "demo": [
+        "Earn two points",
+        "Reset points",
+        "Total points"
+      ],
+      "quiz": [
+        {
+          "question": "What does createSlice generate from the earned reducer?",
+          "options": [
+            "Only a CSS class",
+            "An action creator named earned",
+            "A browser event"
+          ],
+          "answer": 1,
+          "feedback": "The slice exposes generated action creators on its actions object."
+        },
+        {
+          "question": "Why can the slice use state.total += action.payload?",
+          "options": [
+            "Redux Toolkit uses an Immer draft for this reducer",
+            "Redux requires direct mutation everywhere",
+            "configureStore ignores the old value"
+          ],
+          "answer": 0,
+          "feedback": "Immer uses draft edits to produce the next state without mutating the previous state."
+        },
+        {
+          "question": "Where is total stored after registration in configureStore?",
+          "options": [
+            "state.total",
+            "state.actions.total",
+            "state.points.total"
+          ],
+          "answer": 2,
+          "feedback": "The points key in the root reducer determines the slice’s location."
+        }
+      ],
+      "comments": [
+        "Import the APIs this example uses.",
+        "Import the APIs this example uses.",
+        "Define one feature’s state and updates together.",
+        "Prefix the generated action types with points.",
+        "Start with a total of zero.",
+        "List the updates this slice handles.",
+        "Add the action payload to the Immer draft’s total.",
+        "Reset the draft total to zero.",
+        "Close the current block.",
+        "Close the current block.",
+        "Register the slice at state.points and name it in DevTools.",
+        "Get the action creators generated for the two updates.",
+        "Set the number of points earned per click.",
+        "Define the demo component and its default labels.",
+        "Subscribe to the store and read points.total.",
+        "Return the JSX for the interface.",
+        "Group the controls and their output.",
+        "Dispatch a points award and show the amount on the button.",
+        "Dispatch a reset action without a payload.",
+        "Display the store’s latest total.",
+        "Close this JSX element.",
+        "Close the current expression.",
+        "Close the current block."
+      ]
+    },
+    "redux-react": {
+      "title": "Connect React and inspect updates in DevTools",
+      "explanation": "Provider makes a Redux store available to React components below it. useSelector reads a chosen value and subscribes to changes, and useDispatch gives you the function for sending actions. Think of a noticeboard where one person posts a note and everyone watching the board can read it. Open the Redux DevTools browser extension and select React notification lab to inspect inbox/received, its payload, and the state before and after it.",
+      "diagramSteps": [
+        {
+          "label": "Provide the store",
+          "description": "Provider wraps the notification center."
+        },
+        {
+          "label": "Read and dispatch",
+          "description": "The component selects its list and sends generated actions when buttons are clicked."
+        },
+        {
+          "label": "Inspect the update",
+          "description": "The list and count refresh, and DevTools can show the action and state change."
+        }
+      ],
+      "challenge": "Read the unread count with a second useSelector call and use that value in the count label.",
+      "demo": [
+        "Add notification",
+        "Clear notifications",
+        "Unread",
+        "Notification"
+      ],
+      "quiz": [
+        {
+          "question": "Which hook subscribes to the inbox items?",
+          "options": [
+            "useDispatch",
+            "useSelector",
+            "useRef"
+          ],
+          "answer": 1,
+          "feedback": "useSelector reads the selected value and subscribes the component to changes."
+        },
+        {
+          "question": "What gives the notification center access to this store?",
+          "options": [
+            "Provider wrapping it",
+            "The className on the list",
+            "The name of the file"
+          ],
+          "answer": 0,
+          "feedback": "React Redux hooks look for the store in the nearest Provider."
+        },
+        {
+          "question": "What can Redux DevTools show after you click Add notification?",
+          "options": [
+            "Only CSS rules",
+            "The page’s HTML source only",
+            "The dispatched action and resulting store state"
+          ],
+          "answer": 2,
+          "feedback": "Inspect the action’s type and payload, then compare the store state."
+        }
+      ],
+      "comments": [
+        "Import the APIs this example uses.",
+        "Import the APIs this example uses.",
+        "Define the notification feature as a Redux slice.",
+        "Use inbox as the generated action prefix.",
+        "Start with an empty list.",
+        "Declare the supported notifications updates.",
+        "Use separate preparation and reducer functions for received.",
+        "Append the payload to the draft list.",
+        "Generate a stable ID while creating the action.",
+        "Close the current block.",
+        "Empty the list when the clear action arrives.",
+        "Close the current block.",
+        "Close the current block.",
+        "Get both action creators from the slice.",
+        "Register inbox and give the demo store a DevTools name.",
+        "Define the notification panel that reads from Redux.",
+        "Select the notification items and subscribe to their changes.",
+        "Read the store’s dispatch function.",
+        "Return the JSX for the interface.",
+        "Group the controls and their output.",
+        "Create and dispatch a received action.",
+        "Send the clear action on request.",
+        "Announce changes to the number of unread items.",
+        "Render notifications using stable item IDs as keys.",
+        "Close this JSX element.",
+        "Close the current expression.",
+        "Close the current block.",
+        "Define the demo component and its default labels.",
+        "Expose the store to Notifications using Provider.",
+        "Close the current block."
+      ]
+    }
+  },
+  "meta": {
+    "name": "English",
+    "short": "EN",
+    "dir": "ltr"
+  },
+  "hooks": [
+    "Keep a value across renders. Use its setter to request an update.",
+    "Sync with something outside React. Return cleanup to undo a subscription or cancel a request.",
+    "Keep a mutable value or refer to a DOM element without requesting a render.",
+    "Cache a calculation between renders while its dependencies stay the same.",
+    "Cache a function reference while its dependencies stay the same.",
+    "Read a value provided by the nearest matching Context provider.",
+    "Share stateful logic in a named function that starts with use and calls other hooks."
+  ],
+  "customHook": "Custom hooks",
+  "reduxFlow": [
+    {
+      "label": "UI",
+      "description": "The learner clicks a button."
+    },
+    {
+      "label": "Dispatch action",
+      "description": "Dispatch an action that describes what happened."
+    },
+    {
+      "label": "Reducer",
+      "description": "The reducer calculates the next state."
+    },
+    {
+      "label": "Store",
+      "description": "The store holds the updated state."
+    },
+    {
+      "label": "UI updates",
+      "description": "useSelector subscribers render when their selected value changes."
+    }
+  ],
+  "capstoneBrief": "Build a book explorer. Fetch a small catalog of books, link from the catalog to a details view, and let readers save a shortlist they can revisit. Start with the catalog and add features one at a time.",
+  "capstoneTasks": [
+    "Create catalog, book details (/books/:id), and saved-list routes with React Router.",
+    "Fetch the catalog from an API and handle loading, errors, and empty results.",
+    "Use useState for the search field and an effect or custom hook for fetching, with cleanup.",
+    "Use a Redux Toolkit slice for the shortlist and connect it with useSelector and useDispatch.",
+    "Verify navigation and the shortlist, then retry one quiz from each weak topic."
+  ],
+  "loadingPage": "Loading page…",
+  "pauseMotion": "Pause hero animation",
+  "resumeMotion": "Resume hero animation",
+  "goCapstone": "Go to capstone"
+}
